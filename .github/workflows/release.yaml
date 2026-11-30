@@ -77,7 +77,7 @@ jobs:
           output: 'trivy-results.sarif'
 
       - name: Upload Trivy scan results to GitHub Security tab
-        uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/upload-sarif@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
         if: always()
         with:
           sarif_file: 'trivy-results.sarif'
@@ -107,4 +107,4 @@ jobs:
     permissions:
       contents: read
       security-events: write # so zizmor can publish results to the Security tab
-    uses: radiorabe/actions/.github/workflows/test-github-actions.yaml@6373540d4ab86c4ce044b6a67e96aecddf22c7c9 # v0.45.1
+    uses: radiorabe/actions/.github/workflows/test-github-actions.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
