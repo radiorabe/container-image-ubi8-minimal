@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/ubi-minimal:1794443019@sha256:b3314c5f8d009ee6df04ead732bca6d3eaf011750185e348f55fce2678fb30d0
+FROM registry.access.redhat.com/ubi8/ubi-minimal:1797315552@sha256:64314574ef27a82547752fb0a2a3512658eb4ead9a7367368b2be4432f771097
 
 LABEL maintainer="Radio Bern RaBe"
 
